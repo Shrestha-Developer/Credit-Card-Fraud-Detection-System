@@ -1,4 +1,4 @@
-# 💳 Credit Card Fraud Detection SystemA Machine Learning-based web application to detect fraudulent credit card transactions using classification models.---
+# 💳 Credit Card Fraud Detection System - A Machine Learning-based web application to detect fraudulent credit card transactions using classification models.---
 
 ## 🚀 Features- Data preprocessing & feature engineering- Fraud detection using ML models- Imbalanced dataset handling- Model evaluation & report generation- Interactive UI using Streamlit---
 
